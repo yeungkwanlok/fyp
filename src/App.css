@@ -200,6 +200,41 @@ a {
   color: var(--ink);
 }
 
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.75rem;
+  padding: 0.85rem 1.15rem;
+  border: 1px solid var(--lime);
+  background: var(--lime);
+  color: var(--bg);
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.hero__cta span:last-child {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.hero__cta:hover {
+  background: transparent;
+  color: var(--lime);
+  transform: translateY(-2px);
+}
+
+.hero__cta:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
 .hero__scroll {
   position: absolute;
   right: clamp(1.4rem, 6vw, 5rem);

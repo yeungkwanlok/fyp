@@ -120,6 +120,15 @@ function App() {
             <span>Animator #2</span>
             <span>2026</span>
           </div>
+          <a
+            className="hero__cta"
+            href="https://drive.google.com/drive/u/2/folders/1tu56ilpd1xaF6ODcEJVlFrsHNnXIslhk"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>Open project drive</span>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
         <div className="hero__scroll">
           <span>Scroll to the log</span>
