@@ -1,9 +1,32 @@
+:root {
+  color-scheme: dark;
+  font-synthesis-weight: none;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background: #05090a;
+}
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  background: #05090a;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #8dff2f;
+  color: #05090a;
 }
